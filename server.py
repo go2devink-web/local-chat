@@ -26,7 +26,7 @@ import urllib.request
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
-MODEL_ID = os.environ.get("LOCAL_MODEL", "HuggingFaceTB/SmolLM2-360M-Instruct")
+MODEL_ID = os.environ.get("LOCAL_MODEL", "HuggingFaceTB/SmolLM2-135M-Instruct")
 OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "llama3.2:1b")
 OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434").rstrip("/")
 PORT = int(os.environ.get("PORT", "8000"))
