@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalChat — ChatGPT-like local LLM</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <button id="newChatBtn" class="new-chat-btn">+ New chat</button>
+      </div>
+      <div id="convList" class="conv-list"></div>
+      <div class="sidebar-footer">
+        <div class="model-badge" id="modelBadge">Loading model…</div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title" id="topbarTitle">New chat</div>
+      </header>
+      <div id="chat" class="chat"></div>
+      <div class="composer-wrap">
+        <form id="composer" class="composer">
+          <textarea id="input" rows="1" placeholder="Message LocalChat…" autocomplete="off"></textarea>
+          <button type="submit" id="sendBtn" aria-label="Send">➤</button>
+        </form>
+        <div class="hint">Runs entirely on your machine. Model: <span id="modelName">—</span></div>
+      </div>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
